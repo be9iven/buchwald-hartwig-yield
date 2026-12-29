@@ -1,9 +1,6 @@
 # Reading Reactions as Sentences
 
 **Buchwald–Hartwig C–N 결합 반응의 수율 예측과 메커니즘 검증**  
-양성준 · 서울대학교 화학생물공학부 · 2026년 「화학생물공학을 위한 인공지능」 기말 프로젝트
-
-[보고서 열기](report.pdf) · [코드와 실행 결과 보기](yield_prediction.ipynb) · [실행 방법](#run)
 
 **수율을 잘 예측하는 모델은 반응의 어느 단계가 느린지도 알아낼 수 있을까?**
 
